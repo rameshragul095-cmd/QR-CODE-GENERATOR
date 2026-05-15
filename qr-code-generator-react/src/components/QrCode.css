@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap");
+ * {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+body {
+  margin: 0;
+  background: grey;
+}
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  background: #ffffff;
+  width: 380px;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  text-align: center;
+}
+.card h1 {
+  font-size: 18px;
+  color: #3498db;
+  margin-bottom: 20px;
+}
+.qr-code-image {
+  display: block;
+  margin: 0 auto 20px;
+  padding: 5px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+.input-label {
+  display: block;
+  text-align: left;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #3498db;
+  font-weight: 500;
+}
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 5px;
+  border: 2px solid #3498db;
+  font-size: 15px;
+}
+.button-group {
+  display: flex;
+  gap: 10px;
+}
+button {
+  flex: 1;
+  padding: 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color:#fff;
+}
+.generate-button {
+  background-color: #3498db;
+}
+.generate-button:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+.download-button {
+  background-color: #27ae60;
+}
+/* .download-button:hover {
+  background-color: #219a52;
+} */
+.footer {
+  margin-top: 15px;
+  font-size: 13px;
+}
+.footer a {
+  text-decoration: none;
+  color: #3498db;
+}
+
+
+
+
+
+
